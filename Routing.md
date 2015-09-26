@@ -1,7 +1,7 @@
 Routing
 ======================
 
-### Visit via URL
+### Change a URL
 
 1. URL hash changed
 2. Router load target view
